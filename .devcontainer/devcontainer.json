@@ -1,0 +1,22 @@
+{
+  "name": "class-games",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20-bookworm",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "kilocode.Kilo-Code"
+      ],
+      "settings": {
+        "editor.formatOnSave": true,
+        "terminal.integrated.defaultProfile.linux": "bash"
+      }
+    }
+  },
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Next.js dev", "onAutoForward": "openPreview" }
+  },
+  "postCreateCommand": "npm install --no-audit --no-fund || true"
+}
